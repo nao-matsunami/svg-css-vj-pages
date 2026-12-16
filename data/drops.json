@@ -13,6 +13,41 @@
   ],
   "drops": [
     {
+      "date": "2026-12-17",
+      "title": "Vector Signal Rings",
+      "engine": "vector-orbits",
+      "loopSeconds": 8,
+      "palette": [
+        0.95,
+        0.572,
+        0.285,
+        0.275,
+        0.86,
+        0.692
+      ],
+      "copy": "SVGとCSS animationで構成する、軽量なベクターVJループ。",
+      "why": "既存系列として、リング、スポーク、軌道グリフを増やす。DOM上の図形を編集しやすい形で残す。",
+      "research": [
+        {
+          "date": "2026-12-17",
+          "summary": "今日はSVGのmask/filter方向を見た。販売素材としては、黒背景の発光素材だけでなく、ベクターのロゴ風モーションやUIパターンも別ラインにできる。",
+          "sources": [
+            {
+              "label": "MDN SVG filter",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Element/filter",
+              "note": "SVGフィルタ表現の確認。"
+            },
+            {
+              "label": "MDN SVG mask",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/SVG/Element/mask",
+              "note": "マスク表現の確認。"
+            }
+          ],
+          "updatedAt": "2026-12-16T21:48:08.679Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "title": "Kinetic Word Stack",
       "engine": "type-poster",
